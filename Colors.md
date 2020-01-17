@@ -2,9 +2,11 @@
 
 The key color for the design is the purple from our original branding (#4f2d84). The black we are using isn't quite registration black (#000000) but is pretty darn close (#090909).
 
+The palette was created on [Coolors](https://coolors.co/070709-4f2d84-47d8bb-8cf2c6-b7fffc)
+
 ## Colors
 
-| [Color name](https://coolors.co/) | RGB | Hex |
+| [Color name](https://coolors.co/070709-4f2d84-47d8bb-8cf2c6-b7fffc) | RGB | Hex |
 | ----- | --- | --- |
 | Smoky Black | 09, 09, 09 | #090909 |
 | Regalia | 79, 45, 132 | #4f2d84 |
