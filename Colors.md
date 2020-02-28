@@ -6,14 +6,14 @@ The palette was created on [Coolors](https://coolors.co/070709-4f2d84-47d8bb-8cf
 
 ## Colors
 
-| [Color name](https://coolors.co/070709-4f2d84-47d8bb-8cf2c6-b7fffc) | RGB | Hex |
+| Color name| RGB | Hex |
 | ----- | --- | --- |
-| Smoky Black | 09, 09, 09 | #090909 |
-| Regalia | 79, 45, 132 | #4f2d84 |
-| Eucalyptus | 71, 216, 187 | #47d8bb |
-| Middle Blue Green | 140, 242, 198 | #8cf2c6 |
-| Italian Sky Blue | 183, 255, 252 | #b7fffc |
-
+| libscie-purple | 87, 76, 250 | #574CFA |
+| libscie-blue | 5, 28, 252 | #0580FC |
+| libscie-green | 1, 163, 138 | #01A38A |
+| libscie-yellow | 254, 145, 0 | #FE9100 |
+| libscie-red | 235, 3, 76 | #EB034C |
+| libscie-black | 09, 09, 09 | #090909 |
 
 ## Utilization
 
